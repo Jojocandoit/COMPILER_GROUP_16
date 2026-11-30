@@ -59,14 +59,14 @@ The successful completion of this phase will prepare the compiler for code gener
 | Index Number | Full Name | GitHub Username |
 |---|---|---|
 | PS/CSC/23/0171 | Emmanuella Odonkor Kwarteng | [SHS-Inspirations](https://github.com/SHS-Inspirations) |
-| PS/CSC/23/0172 | Andy Gyasi Asare | [AndyDhausty](https://github.com/AndyDhausty) |
+| PS/CSC/23/0172 | Andy Gyasi Asare | [AndyDhausty or AndyDhausty9](https://github.com/AndyDhausty) or (https://github.com/AndyDhausty9)|
 | PS/CSC/23/0174 | Arthur Collins | [Jojocandoit](https://github.com/Jojocandoit) |
-| PS/CSC/23/0175 | Acquah Boakye Emmanuel | [kay0004](https://github.com/kay0004) |
-| PS/CSC/23/0176 | Bismark Nyarko | [bismark432-hash](https://github.com/bismark432-hash) |
+| PS/CSC/23/0175 | Acquah Boakye Emmanuel | [Acquah Boakye Emmanuel](https://github.com/kay0004) |
+| PS/CSC/23/0176 | Bismark Nyarko | [bismarkn432-hash](https://github.com/bismarkn432-hash) |
 | PS/CSC/23/0177 | Tahiru Tijani Dawuda | [OneCydeGH](https://github.com/OneCydeGH) |
 | PS/CSC/23/0178 | Tetteh Robert Kwaku | [Robbo77](https://github.com/Robbo77) |
 | PS/CSC/23/0179 | Adjei Collins | [Snilloc-7](https://github.com/Snilloc-7) |
-| PS/CSC/23/0180 | Evans Obiri Yeboah | [evans06-dot](https://github.com/evans06-dot) |
+| PS/CSC/23/0180 | Evans Obiri Yeboah | [evansobiriyeboah06-dot](https://github.com/evansobiriyeboah06-dot) |
 | PS/CSC/23/0181 | Christian Donkor | [Techphlakes](https://github.com/Techphlakes) |
 
 ---

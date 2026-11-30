@@ -49,8 +49,7 @@ if (type != ValueType.BOOLEAN
 && type != ValueType.UNKNOWN) {
 errors.add(new SemanticError(
 null,
-"Control-flow conditions must produce a 
-Boolean value."
+"Control-flow conditions must produce a Boolean value."
 ));
 }
 }
