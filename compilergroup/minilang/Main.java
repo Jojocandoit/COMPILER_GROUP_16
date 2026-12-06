@@ -86,6 +86,25 @@ public class Main {
             System.out.println(instruction);
         }
 
+         // PHASE 4: TARGET CODE GENERATION
+
+        System.out.println(
+        "\n========== TARGET CODE GENERATION =========="
+        );
+
+        CodeGenerator codeGenerator = new CodeGenerator();
+
+        TargetProgram targetProgram =
+        codeGenerator.generate(ir);
+
+         System.out.println(targetProgram);
+
+        System.out.println(
+        "\nTarget code generation completed successfully."
+        );
+
+
         System.out.println("\nCompiler phases completed.");
     }
+
 }
