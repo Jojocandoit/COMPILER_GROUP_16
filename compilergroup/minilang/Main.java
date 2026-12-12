@@ -102,6 +102,23 @@ public class Main {
         System.out.println(
         "\nTarget code generation completed successfully."
         );
+        
+        // PHASE 5: CODE OPTIMIZATION
+
+        System.out.println("\n========== OPTIMIZATION ==========");
+
+        IROptimizer optimizer = new IROptimizer();
+
+        List<IRInstruction> optimizedIR =
+                optimizer.optimize(ir);
+
+        System.out.println("\nOptimized Intermediate Representation:");
+
+        for (IRInstruction instruction : optimizedIR) {
+            System.out.println(instruction);
+        }
+
+        System.out.println("\nOptimization completed successfully.");
 
 
         System.out.println("\nCompiler phases completed.");
