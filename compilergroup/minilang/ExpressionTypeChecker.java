@@ -22,9 +22,18 @@ public class ExpressionTypeChecker {
 
             Object value = literal.value();
 
-            if (value instanceof Number) {
-                return ValueType.DECIMAL;
-            }
+          if (value instanceof Number) {
+
+    if (value instanceof Integer
+            || value instanceof Long
+            || value instanceof Short
+            || value instanceof Byte) {
+
+        return ValueType.INTEGER;
+    }
+
+    return ValueType.DECIMAL;
+}
 
             if (value instanceof String) {
 

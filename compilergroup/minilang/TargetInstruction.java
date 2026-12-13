@@ -1,4 +1,5 @@
-Apackage com.compilergroup.minilang;
+
+package com.compilergroup.minilang;
 
 public record TargetInstruction(
         TargetOpcode opcode,

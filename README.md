@@ -80,39 +80,32 @@ The program demonstrates variable assignment, arithmetic operations, optimizatio
 
 The final demonstration includes evidence that the completed compiler successfully compiles and runs the sample MiniLang program.
 
-Final Demonstration
+### Final Demonstration
 
 As part of the final submission, our group provides a sample program written in MiniLang to demonstrate the compiler's functionality.
 
-The demonstration is intended to show the compilation process and the resulting output when the sample program is processed by the compiler.
-
-The sample program and demonstration evidence are organised in the repository under the docs/ directory.
+The demonstration is intended to show the compilation process and the resulting output when the sample program is processed by the compiler. The sample program and demonstration evidence are organised in the repository under the docs/ directory.
 
 
-Use of Artificial Intelligence (AI)
+### Use of Artificial Intelligence (AI)
 
 Artificial Intelligence tools were used as supplementary resources during selected parts of the development of this project.
 
 AI assistance was used in areas such as:
 
 Explaining compiler concepts and helping the group understand certain implementation approaches.
-
 Assisting with the development and refinement of selected code sections.
-
 Supporting debugging, code review, and the identification of possible errors.
-
 Providing guidance on testing, documentation, and project organisation.
 
 The group remained responsible for making implementation decisions, adapting and integrating the code into the compiler, reviewing the work, and testing the different components.
 
-Testing and Final Submission
+### Testing and Final Submission
 
 The final submission includes the following demonstration materials:
 
 A terminal transcript showing the compiler demonstration.
-
 A screenshot of the demonstration.
-
 A short screen recording of the demonstration.
 
 ## Technologies and Tools
@@ -121,6 +114,9 @@ A short screen recording of the demonstration.
 - **Build Tool:** Apache Maven
 - **Code Editor:** Visual Studio Code
 - **Version Control:** Git and GitHub
+- **AI Tool Used:** Chatgpt
+
+
 
 ## Group Members
 

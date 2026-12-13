@@ -1,0 +1,108 @@
+========== LEXICAL ANALYSIS ==========
+Token{type=SET, lexeme='SET', line=1}
+Token{type=IDENTIFIER, lexeme='total', line=1}
+Token{type=ASSIGN, lexeme='=', line=1}
+Token{type=INTEGER, lexeme='10', line=1}
+Token{type=PLUS, lexeme='+', line=1}
+Token{type=INTEGER, lexeme='5', line=1}
+Token{type=NEWLINE, lexeme='
+', line=1}
+Token{type=SET, lexeme='SET', line=2}
+Token{type=IDENTIFIER, lexeme='age', line=2}
+Token{type=ASSIGN, lexeme='=', line=2}
+Token{type=INTEGER, lexeme='20', line=2}
+Token{type=NEWLINE, lexeme='
+', line=2}
+Token{type=IF, lexeme='IF', line=3}
+Token{type=IDENTIFIER, lexeme='age', line=3}
+Token{type=GREATER_EQUAL, lexeme='>=', line=3}
+Token{type=INTEGER, lexeme='18', line=3}
+Token{type=NEWLINE, lexeme='
+', line=3}
+Token{type=DISPLAY, lexeme='DISPLAY', line=4}
+Token{type=STRING, lexeme='"Adult"', line=4}
+Token{type=NEWLINE, lexeme='
+', line=4}
+Token{type=ELSE, lexeme='ELSE', line=5}
+Token{type=NEWLINE, lexeme='
+', line=5}
+Token{type=DISPLAY, lexeme='DISPLAY', line=6}
+Token{type=STRING, lexeme='"Minor"', line=6}
+Token{type=NEWLINE, lexeme='
+', line=6}
+Token{type=END, lexeme='END', line=7}
+Token{type=NEWLINE, lexeme='
+', line=7}
+Token{type=DISPLAY, lexeme='DISPLAY', line=8}
+Token{type=IDENTIFIER, lexeme='total', line=8}
+Token{type=NEWLINE, lexeme='
+', line=8}
+Token{type=EOF, lexeme='', line=9}
+
+========== SYNTAX ANALYSIS ==========
+Syntax analysis completed successfully.
+
+========== SEMANTIC ANALYSIS ==========
+Semantic analysis completed successfully.
+
+========== SYMBOL TABLE ==========
+total : INTEGER
+age : INTEGER
+
+========== INTERMEDIATE REPRESENTATION ==========
+t1 = 10 + 5
+total = t1
+age = 20
+t2 = age >= 18
+IF_FALSE t2 GOTO L1
+PRINT "Adult"
+GOTO L2
+L1:
+PRINT "Minor"
+L2:
+PRINT total
+
+========== TARGET CODE GENERATION ==========
+PUSH_CONST 10
+PUSH_CONST 5
+ADD
+STORE t1
+LOAD t1
+STORE total
+PUSH_CONST 20
+STORE age
+LOAD age
+PUSH_CONST 18
+GE
+STORE t2
+LOAD t2
+JUMP_IF_FALSE L1
+PUSH_CONST "Adult"
+PRINT
+JUMP L2
+LABEL L1
+PUSH_CONST "Minor"
+PRINT
+LABEL L2
+LOAD total
+PRINT
+
+
+Target code generation completed successfully.
+
+========== OPTIMIZATION ==========
+
+Optimized Intermediate Representation:
+total = 15
+age = 20
+IF_FALSE true GOTO L1
+PRINT "Adult"
+GOTO L2
+L1:
+PRINT "Minor"
+L2:
+PRINT total
+
+Optimization completed successfully.
+
+Compiler phases completed.

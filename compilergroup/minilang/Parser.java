@@ -299,44 +299,47 @@ public class Parser {
         return new Ast.Display(value);
     }
 
-// Handle equality operators == and != private Ast.Expr equality() {
-Ast.Expr expr = comparison();
 
-while (match(
-        TokenType.EQUAL_EQUAL,
-        TokenType.NOT_EQUAL
-)) {
+    // Handle equality operators == and !=
+    private Ast.Expr equality() {
 
-    Token operator = previous();
+        Ast.Expr expr = comparison();
 
-    Ast.Expr right = comparison();
+        while (match(
+                TokenType.EQUAL_EQUAL,
+                TokenType.NOT_EQUAL
+        )) {
 
-    expr = new Ast.Binary(expr, operator, right);
-}
+            Token operator = previous();
+            Ast.Expr right = comparison();
 
-return expr;
-}
-// Handle comparison operators >, >=, < and <= private Ast.Expr comparison() {
+            expr = new Ast.Binary(expr, operator, right);
+        }
 
+        return expr;
+    }
 
-Ast.Expr expr = term();
+    // Handle comparison operators >, >=, < and <=
+    private Ast.Expr comparison() {
 
-while (match(
-        TokenType.GREATER_THAN,
-        TokenType.GREATER_EQUAL,
-        TokenType.LESS_THAN,
-        TokenType.LESS_EQUAL
-)) {
+        Ast.Expr expr = term();
 
-    Token operator = previous();
+        while (match(
+                TokenType.GREATER_THAN,
+                TokenType.GREATER_EQUAL,
+                TokenType.LESS_THAN,
+                TokenType.LESS_EQUAL
+        )) {
 
-    Ast.Expr right = term();
+            Token operator = previous();
+            Ast.Expr right = term();
 
-    expr = new Ast.Binary(expr, operator, right);
-}
+            expr = new Ast.Binary(expr, operator, right);
+        }
 
-return expr;
-}
+        return expr;
+    }
+
 
 // Parse IF and ELSE statements
 private Ast.If parseIf() {

@@ -1,0 +1,3 @@
+SET total = 10 + 5
+SET bonus = total * 1
+DISPLAY bonus
